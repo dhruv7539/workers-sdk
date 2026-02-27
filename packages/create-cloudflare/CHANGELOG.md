@@ -1,5 +1,11 @@
 # create-cloudflare
 
+## 2.64.5
+
+### Patch Changes
+
+- [#12692](https://github.com/cloudflare/workers-sdk/pull/12692) [`f671934`](https://github.com/cloudflare/workers-sdk/commit/f671934de19985285453af15f396b228b4a0858b) Thanks [@roli-lpci](https://github.com/roli-lpci)! - Remove unused `chalk` dependency from create-cloudflare.
+
 ## 2.64.4
 
 ### Patch Changes
